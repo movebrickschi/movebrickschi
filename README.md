@@ -134,14 +134,16 @@
 
 ## 🌟 Featured Projects · 精选项目
 
-> 以下为公开的代表项目，更多企业级私有项目可在洽谈合作时演示。<br/>
-> The projects below are publicly available. Private enterprise projects are available for demos on request.
+> 精选项目按各仓库公开分支上最近一次修改源码的提交时间，从新到旧排序。更多企业级私有项目可在洽谈合作时演示。<br/>
+> Projects are ordered by their latest source-code commit across public branches. Private enterprise projects are available for demos on request.
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
 ### 🖥️ [Git Manager](https://github.com/movebrickschi/git-manager)
+
+[2026-08-27](https://github.com/movebrickschi/git-manager/commit/5eae0a360ad686d8f71fbc3b94e5840985705c8d)
 
 IDEA 风格的 Git 桌面客户端，支持可视化提交历史、多仓库管理、三路合并和 AI 生成提交说明。<br/><br/>
 An IntelliJ-style Git desktop client with a visual commit graph, multi-repository management, three-way merge, and AI-generated commit messages.
@@ -153,7 +155,24 @@ An IntelliJ-style Git desktop client with a visual commit graph, multi-repositor
 </td>
 <td width="50%" valign="top">
 
+### 🔄 [work-resume-mcp](https://github.com/movebrickschi/work-resume-mcp)
+
+[2026-06-06](https://github.com/movebrickschi/work-resume-mcp/commit/531692cac77e9a576b50dbd7f573b8acfbf78c9a)
+
+为 AI 编程助手保存任务进度和检查点，帮助 Cursor、Claude Code 和 Codex 在新会话中接续工作。<br/><br/>
+An MCP server that saves task progress and checkpoints so Cursor, Claude Code, and Codex can pick up work in a new session.
+
+![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![MCP](https://img.shields.io/badge/-MCP-6E40C9?style=flat-square)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 ### 🧰 [Harness Engineering MCP](https://github.com/movebrickschi/harness-engineering-mcp)
+
+[2026-05-29](https://github.com/movebrickschi/harness-engineering-mcp/commit/4f26d66dd6038e75cb41c389d7b70702f2f6bbe0)
 
 面向 Cursor、Claude Code 和 Codex 的工程流程工具，通过 MCP 和 CLI 初始化项目规范、将任务匹配到相应流程，并执行质量检查。<br/><br/>
 An MCP server and CLI that set up project standards, route tasks to the appropriate workflows, and run quality checks for Cursor, Claude Code, and Codex.
@@ -163,22 +182,55 @@ An MCP server and CLI that set up project standards, route tasks to the appropri
 ![CLI](https://img.shields.io/badge/-CLI-24292F?style=flat-square)
 
 </td>
+<td width="50%" valign="top">
+
+### 📰 [daily_newspaper_generator](https://github.com/movebrickschi/daily_newspaper_generator)
+
+[2026-05-13](https://github.com/movebrickschi/daily_newspaper_generator/commit/a66cc1089f897bac2ba88e24fdb357cc940e365f)
+
+IntelliJ IDEA 插件，按时间范围和作者汇总 Git 提交，生成日报、周报和月报。<br/><br/>
+An IntelliJ IDEA plugin that turns Git commits into daily, weekly, and monthly reports filtered by date range and author.
+
+![Java](https://img.shields.io/badge/-Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![IntelliJ IDEA](https://img.shields.io/badge/-IntelliJ%20IDEA-000000?style=flat-square&logo=intellijidea&logoColor=white)
+
+</td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 🔄 [work-resume-mcp](https://github.com/movebrickschi/work-resume-mcp)
+### 🔎 [Restful-all](https://github.com/movebrickschi/Restful-all)
 
-为 AI 编程助手保存任务进度和检查点，帮助 Cursor、Claude Code 和 Codex 在新会话中接续工作。<br/><br/>
-An MCP server that saves task progress and checkpoints so Cursor, Claude Code, and Codex can pick up work in a new session.
+[2026-05-13](https://github.com/movebrickschi/Restful-all/commit/afd2cee9523ba9026bc51d276533c4950aea7972)
 
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![MCP](https://img.shields.io/badge/-MCP-6E40C9?style=flat-square)
+IntelliJ IDEA 插件，可搜索 REST 路由并跳转到处理方法，支持 Spring Boot、NestJS、Express、FastAPI 和 Flask。<br/><br/>
+An IntelliJ IDEA plugin that finds REST routes and jumps to their handlers across Spring Boot, NestJS, Express, FastAPI, and Flask.
+
+![Kotlin](https://img.shields.io/badge/-Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![IntelliJ IDEA](https://img.shields.io/badge/-IntelliJ%20IDEA-000000?style=flat-square&logo=intellijidea&logoColor=white)
 
 </td>
 <td width="50%" valign="top">
 
+### 🤖 [agent-study](https://github.com/movebrickschi/agent-study)
+
+[2026-03-25](https://github.com/movebrickschi/agent-study/commit/7e5bc2ba831accd025f3faadc5bbcea6201b5048)
+
+基于 LangChain4j 和 Ollama 的 Java AI Agent 示例，包含本地模型调用和 SQL 诊断。<br/><br/>
+Java AI agent examples built with LangChain4j and Ollama, including local model integration and SQL diagnostics.
+
+![Java](https://img.shields.io/badge/-Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![LangChain4j](https://img.shields.io/badge/-LangChain4j-008060?style=flat-square)
+![Ollama](https://img.shields.io/badge/-Ollama-24292F?style=flat-square)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 ### 🔍 [RESTful Route Finder](https://github.com/movebrickschi/Restful-all-cusor)
+
+[2026-03-25](https://github.com/movebrickschi/Restful-all-cusor/commit/747c0298cdb6f1b804b13fa580c776b6de74cce5)
 
 VS Code / Cursor 扩展，支持搜索 Spring Boot、NestJS、Express、FastAPI 和 Flask 的 REST 路由，并直接跳转到源码。<br/><br/>
 A VS Code and Cursor extension that finds REST routes and jumps to their definitions in Spring Boot, NestJS, Express, FastAPI, and Flask.
@@ -186,6 +238,19 @@ A VS Code and Cursor extension that finds REST routes and jumps to their definit
 ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![VS Code](https://img.shields.io/badge/-VS%20Code-007ACC?style=flat-square)
 ![Cursor](https://img.shields.io/badge/-Cursor-24292F?style=flat-square)
+
+</td>
+<td width="50%" valign="top">
+
+### 📈 [Code Statistic](https://github.com/movebrickschi/code_statistic)
+
+[2026-01-31](https://github.com/movebrickschi/code_statistic/commit/89dd169cbb36cc7ccf312cf99bb36c28f307330d)
+
+IntelliJ IDEA 插件，按作者统计当前 Git 分支的提交次数和代码增删行数，支持指定日期范围。<br/><br/>
+An IntelliJ IDEA plugin that reports commits and lines added or removed by author, filtered by date range on the current Git branch.
+
+![Java](https://img.shields.io/badge/-Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![IntelliJ IDEA](https://img.shields.io/badge/-IntelliJ%20IDEA-000000?style=flat-square&logo=intellijidea&logoColor=white)
 
 </td>
 </tr>
@@ -197,12 +262,8 @@ A VS Code and Cursor extension that finds REST routes and jumps to their definit
 | 仓库 / Repo | 说明 / Description |
 | --- | --- |
 | [easy-tool](https://github.com/movebrickschi/easy-tool) | 基于 Spring Boot 和 Hutool 的模块化工具集 / Modular Spring Boot and Hutool toolkit |
-| [Restful-all](https://github.com/movebrickschi/Restful-all) | IntelliJ IDEA 的多框架 REST 路由搜索插件 / REST route search across frameworks for IntelliJ IDEA |
-| [daily_newspaper_generator](https://github.com/movebrickschi/daily_newspaper_generator) | 根据 Git 提交生成日报和周报的 IntelliJ IDEA 插件 / IntelliJ IDEA plugin that generates daily and weekly reports from Git commits |
 | [mysql2pg](https://github.com/movebrickschi/mysql2pg) | 将 MySQL 字段类型、索引和约束转换为 PostgreSQL 脚本 / Converts MySQL types, indexes, and constraints into PostgreSQL SQL |
 | [easy-redis-tool-spring-boot-starter](https://github.com/movebrickschi/easy-redis-tool-spring-boot-starter) | 集成 Redis + Redisson 的 Spring Boot Starter，开箱即用 / Ready-to-use Redis & Redisson starter |
-| [agent-study](https://github.com/movebrickschi/agent-study) | AI Agent 学习与实战 Demo / Hands-on demos for AI Agents |
-| [code_statistic](https://github.com/movebrickschi/code_statistic) | 基于 Git 提交记录的代码量统计工具 / Lines-of-code stats from Git history |
 | [springboot-redis-rabbitmq-seckill](https://github.com/movebrickschi/springboot-redis-rabbitmq-seckill) | Redis + RabbitMQ 秒杀系统实战 / Flash-sale system with Redis & RabbitMQ |
 | [spring-cloud-gateway-websocket](https://github.com/movebrickschi/spring-cloud-gateway-websocket) | Spring Cloud Gateway 转发 WebSocket 完整方案 / WebSocket through Spring Cloud Gateway |
 | [sip-server-demo](https://github.com/movebrickschi/sip-server-demo) / [sipCalling](https://github.com/movebrickschi/sipCalling) | SIP 协议音视频通话实战 / SIP protocol VoIP calling examples |
